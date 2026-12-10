@@ -1,9 +1,9 @@
 {
  "files": {
   "top_anime.json": {
-   "sha": "7d841bfe9e5db8a0",
-   "updated": "2026-12-09",
-   "bytes": 35872
+   "sha": "9f3347047531bb77",
+   "updated": "2026-12-10",
+   "bytes": 35798
   },
   "synopsis_ar.json": {
    "sha": "b2ad00991c96ae98",
@@ -21,5 +21,5 @@
    "bytes": 32439
   }
  },
- "checked": "2026-12-09T15:11:20.841Z"
+ "checked": "2026-12-10T17:09:26.847Z"
 }
